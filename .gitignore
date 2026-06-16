@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+
+# Working directories
+/tmp/
+*.log
+*.tmp
+
+# yt-dlp output
+*.part
+*.ytdl
+q*.txt
+candidates.json
+*_check_report.json
+*_final.json
+
+# Claude Code transcripts (if any leak in)
+.claude/projects/
+
+# Output xlsx (don't commit user-generated outputs; keep example in examples/)
+~$*.xlsx
